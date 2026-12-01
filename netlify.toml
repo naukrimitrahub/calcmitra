@@ -1,0 +1,3 @@
+[build]
+  publish = "."
+# No build command, package installation, functions or external dependencies.
