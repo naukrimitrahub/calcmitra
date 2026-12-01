@@ -8,15 +8,6 @@ const tools=[
 'Enter inside dimensions and required ACH. Metres are converted to feet. ACH is a design input, not a recommendation.','अंदर के आयाम और आवश्यक ACH भरें। मीटर को फीट में बदला जाता है। ACH डिजाइन इनपुट है, सिफारिश नहीं।'],
 ['duct-size','HVAC','Duct size calculator','डक्ट आकार कैलकुलेटर',[
 ['q','Airflow (CFM)','वायु प्रवाह (CFM)',1000],['vel','Target velocity','लक्षित वेग',800],['vu','Velocity unit','वेग इकाई','fpm',vu]],
-const cats={HVAC:['HVAC / Air conditioning','HVAC / वातानुकूलन'],Electrical:['Electrical','विद्युत'],Mechanical:['Mechanical / Pumps','मैकेनिकल / पंप'],Converters:['Converters','परिवर्तक']};
-const phase=[['3','3-phase','3-फेज'],['1','1-phase','1-फेज']],len=[['ft','Feet (ft)','फीट (ft)'],['m','Metres (m)','मीटर (m)']],vu=[['fpm','Feet/min (fpm)','फीट/मिनट'],['ms','Metres/sec (m/s)','मीटर/सेकंड']],qu=[['m3h','m³/h','m³/h'],['lpm','L/min','लीटर/मिनट']],col=[['0','Black','काला'],['1','Brown','भूरा'],['2','Red','लाल'],['3','Orange','नारंगी'],['4','Yellow','पीला'],['5','Green','हरा'],['6','Blue','नीला'],['7','Violet','बैंगनी'],['8','Grey','स्लेटी'],['9','White','सफेद']];
-const tools=[
-['airflow-cfm','HVAC','Room airflow calculator','कमरे का वायु प्रवाह',[
-['l','Length','लंबाई',10],['w','Width','चौड़ाई',10],['h','Height','ऊँचाई',10],['unit','Dimension unit','आयाम इकाई','ft',len],['ach','Air changes/hour (ACH)','वायु परिवर्तन/घंटा (ACH)',6]],
-'CFM = volume(ft³) × ACH / 60; m³/h = CFM × 1.6990108',
-'Enter inside dimensions and required ACH. Metres are converted to feet. ACH is a design input, not a recommendation.','अंदर के आयाम और आवश्यक ACH भरें। मीटर को फीट में बदला जाता है। ACH डिजाइन इनपुट है, सिफारिश नहीं।'],
-['duct-size','HVAC','Duct size calculator','डक्ट आकार कैलकुलेटर',[
-['q','Airflow (CFM)','वायु प्रवाह (CFM)',1000],['vel','Target velocity','लक्षित वेग',800],['vu','Velocity unit','वेग इकाई','fpm',vu]],
 'A(ft²) = CFM / velocity(fpm); D = √(4A/π); W = √(A×ratio); H = √(A/ratio)',
 '400–900 fpm is only a rough comfort branch-duct range. Noise, pressure loss and standards govern design. Rectangles round UP to 25 mm increments; actual velocity is shown.','400–900 fpm केवल मोटा कम्फर्ट ब्रांच-डक्ट मार्गदर्शन है। शोर, दबाव हानि और मानक जरूरी हैं। आयत आकार 25 mm के अगले गुणक तक बढ़ता है; वास्तविक वेग भी देखें।'],
 ['cooling-load','HVAC','Cooling load estimate','कूलिंग लोड अनुमान',[
